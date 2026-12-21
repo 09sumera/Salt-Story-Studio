@@ -26,3 +26,46 @@ blob-report/
 *.p12
 *.pfx
 credentials*.json
+
+# Dependencies
+node_modules/
+
+# Build outputs
+.next/
+.next-*/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# AI development tools
+.gravitas/
+Gravitas/
+.antigravity/
+.gemini/
+.agy/
+.codex/
+
+# Temporary files and backups
+artifacts/
+backup/
+backups/
+*.log
+*.zip
+*.mp4
+
+# Testing
+test-results/
+playwright-report/
+coverage/
+
+# System files
+.DS_Store
+Thumbs.db
