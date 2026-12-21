@@ -1,0 +1,1069 @@
+{
+  "industries": [
+    {
+      "industryId": "cafes-coffee",
+      "name": "Cafés & Coffee Brands",
+      "introduction": "Build a recognisable character around the places, products and rituals people return to.",
+      "considerations": "A distinct identity, menu and product storytelling, and a consistent rhythm across in-store and digital touchpoints.",
+      "serviceSlugs": [
+        "branding-strategy",
+        "content-creation",
+        "graphic-design",
+        "social-media-marketing",
+        "website-development-ui-ux"
+      ],
+      "displayOrder": 0,
+      "publicationStatus": "published"
+    },
+    {
+      "industryId": "restaurants-hospitality",
+      "name": "Restaurants & Hospitality",
+      "introduction": "Bring the atmosphere and point of view of a hospitality brand into its everyday communications.",
+      "considerations": "Clear positioning, timely campaign creative, useful digital information and a coherent visual language.",
+      "serviceSlugs": [
+        "branding-strategy",
+        "social-media-marketing",
+        "content-creation",
+        "graphic-design",
+        "website-development-ui-ux"
+      ],
+      "displayOrder": 1,
+      "publicationStatus": "published"
+    },
+    {
+      "industryId": "gyms-fitness",
+      "name": "Gyms & Fitness",
+      "introduction": "Give a fitness brand an encouraging voice and a visual system that feels built for its community.",
+      "considerations": "A credible identity, approachable content, clear membership journeys and purposeful campaign planning.",
+      "serviceSlugs": [
+        "branding-strategy",
+        "content-creation",
+        "social-media-marketing",
+        "website-development-ui-ux",
+        "performance-marketing"
+      ],
+      "displayOrder": 2,
+      "publicationStatus": "published"
+    },
+    {
+      "industryId": "lifestyle-fashion",
+      "name": "Lifestyle & Fashion",
+      "introduction": "Shape distinctive stories and visual worlds for brands with a strong sense of style.",
+      "considerations": "A cohesive point of view, considered product storytelling, campaign art direction and useful digital experiences.",
+      "serviceSlugs": [
+        "branding-strategy",
+        "content-creation",
+        "graphic-design",
+        "social-media-marketing",
+        "website-development-ui-ux"
+      ],
+      "displayOrder": 3,
+      "publicationStatus": "published"
+    },
+    {
+      "industryId": "startups-small-businesses",
+      "name": "Startups & Small Businesses",
+      "introduction": "Build the essentials that help a growing business explain what it does and why it matters.",
+      "considerations": "Positioning, a flexible identity, clear messaging and a digital home that can grow with the business.",
+      "serviceSlugs": [
+        "branding-strategy",
+        "graphic-design",
+        "website-development-ui-ux",
+        "content-creation",
+        "performance-marketing"
+      ],
+      "displayOrder": 4,
+      "publicationStatus": "published"
+    },
+    {
+      "industryId": "fmcg-d2c",
+      "name": "FMCG & D2C Brands",
+      "introduction": "Connect product, packaging and digital storytelling through a recognisable brand idea.",
+      "considerations": "Distinctive shelf and screen presence, consistent product narratives and planned campaign creative.",
+      "serviceSlugs": [
+        "branding-strategy",
+        "graphic-design",
+        "content-creation",
+        "social-media-marketing",
+        "performance-marketing"
+      ],
+      "displayOrder": 5,
+      "publicationStatus": "published"
+    },
+    {
+      "industryId": "retail-local-businesses",
+      "name": "Retail & Local Businesses",
+      "introduction": "Help a local business express what makes it worth finding, visiting and remembering.",
+      "considerations": "A clear identity, useful local discovery content and connected in-person and online touchpoints.",
+      "serviceSlugs": [
+        "branding-strategy",
+        "graphic-design",
+        "social-media-marketing",
+        "content-creation",
+        "website-development-ui-ux"
+      ],
+      "displayOrder": 6,
+      "publicationStatus": "published"
+    }
+  ],
+  "services": [
+    {
+      "serviceId": "branding-strategy",
+      "slug": "branding-strategy",
+      "title": "Branding & Strategy",
+      "heading": "We don't just design logos. We build identities.",
+      "description": "We help businesses discover who they are, what they stand for and how they should communicate with the world.",
+      "fullDescription": "We help businesses discover who they are, what they stand for and how they should communicate with the world — bringing positioning, identity and language into one considered foundation.",
+      "businessNeed": "A clearer position and a recognisable visual and verbal identity to guide brand communication.",
+      "deliverables": [
+        "Brand research and discovery",
+        "Market and competitor analysis",
+        "Brand positioning",
+        "Brand naming",
+        "Logo design",
+        "Visual identity design",
+        "Brand guidelines",
+        "Brand storytelling",
+        "Tone of voice development",
+        "Packaging design",
+        "Rebranding",
+        "Brand communication strategy"
+      ],
+      "relatedServiceIds": [
+        "graphic-design",
+        "content-creation",
+        "website-development-ui-ux"
+      ],
+      "relatedIndustryIds": [
+        "cafes-coffee",
+        "restaurants-hospitality",
+        "gyms-fitness",
+        "lifestyle-fashion",
+        "startups-small-businesses",
+        "fmcg-d2c",
+        "retail-local-businesses"
+      ],
+      "seo": {
+        "title": "Branding & Strategy",
+        "description": "We help businesses discover who they are, what they stand for and how they should communicate with the world."
+      },
+      "displayOrder": 0,
+      "publicationStatus": "published",
+      "visual": "identity",
+      "theme": "burgundy",
+      "position": {
+        "x": 0.14,
+        "y": 0.27
+      },
+      "mobilePosition": {
+        "x": 0.25,
+        "y": 0.38
+      }
+    },
+    {
+      "serviceId": "social-media-marketing",
+      "slug": "social-media-marketing",
+      "title": "Social Media Marketing",
+      "heading": "Make people stop scrolling.",
+      "description": "We create purposeful social media experiences that help brands build visibility, communicate consistently and connect with their audiences.",
+      "fullDescription": "We create purposeful social media experiences that help brands build visibility, communicate consistently and connect with their audiences across every priority channel.",
+      "businessNeed": "A consistent channel direction and a considered rhythm for publishing brand-shaped social creative.",
+      "deliverables": [
+        "Social media strategy",
+        "Instagram management",
+        "Facebook management",
+        "LinkedIn management",
+        "Content planning",
+        "Monthly content calendars",
+        "Content ideation",
+        "Caption writing",
+        "Reel strategy",
+        "Community management",
+        "Campaign planning",
+        "Trend research",
+        "Monthly analytics and reporting"
+      ],
+      "relatedServiceIds": [
+        "content-creation",
+        "graphic-design",
+        "performance-marketing"
+      ],
+      "relatedIndustryIds": [
+        "cafes-coffee",
+        "restaurants-hospitality",
+        "gyms-fitness",
+        "lifestyle-fashion",
+        "fmcg-d2c",
+        "retail-local-businesses"
+      ],
+      "seo": {
+        "title": "Social Media Marketing",
+        "description": "We create purposeful social media experiences that help brands build visibility, communicate consistently and connect with their audiences."
+      },
+      "displayOrder": 1,
+      "publicationStatus": "published",
+      "visual": "social",
+      "theme": "pastel-blue",
+      "position": {
+        "x": 0.78,
+        "y": 0.18
+      },
+      "mobilePosition": {
+        "x": 0.75,
+        "y": 0.38
+      }
+    },
+    {
+      "serviceId": "content-creation",
+      "slug": "content-creation",
+      "title": "Content Creation",
+      "heading": "Stories are better when they are experienced.",
+      "description": "We produce visual content that captures attention, communicates emotion and brings brands to life.",
+      "fullDescription": "We produce visual content that captures attention, communicates emotion and brings brands to life across photography, film, short-form storytelling and post-production.",
+      "businessNeed": "Story-led words and visuals, with a clear creative direction for content production.",
+      "deliverables": [
+        "Product photography",
+        "Food and beverage photography",
+        "Lifestyle photography",
+        "Commercial photography",
+        "Brand photography",
+        "Event photography",
+        "Videography",
+        "Brand films",
+        "Promotional videos",
+        "Instagram Reels",
+        "Short-form content",
+        "Creative direction",
+        "Storyboarding",
+        "Video editing",
+        "Post-production"
+      ],
+      "relatedServiceIds": [
+        "branding-strategy",
+        "social-media-marketing",
+        "graphic-design"
+      ],
+      "relatedIndustryIds": [
+        "cafes-coffee",
+        "restaurants-hospitality",
+        "gyms-fitness",
+        "lifestyle-fashion",
+        "startups-small-businesses",
+        "fmcg-d2c",
+        "retail-local-businesses"
+      ],
+      "seo": {
+        "title": "Content Creation",
+        "description": "We produce visual content that captures attention, communicates emotion and brings brands to life."
+      },
+      "displayOrder": 2,
+      "publicationStatus": "published",
+      "visual": "content",
+      "theme": "buttermilk",
+      "position": {
+        "x": 0.88,
+        "y": 0.55
+      },
+      "mobilePosition": {
+        "x": 0.75,
+        "y": 0.6
+      }
+    },
+    {
+      "serviceId": "graphic-design",
+      "slug": "graphic-design",
+      "title": "Graphic Design",
+      "heading": "Design that does more than look good.",
+      "description": "We develop distinctive visual communication that helps businesses stand out while maintaining consistency across every touchpoint.",
+      "fullDescription": "We develop distinctive visual communication that helps businesses stand out while maintaining consistency across every digital, print, packaging and campaign touchpoint.",
+      "businessNeed": "A purposeful visual language carried through campaign, digital and print materials.",
+      "deliverables": [
+        "Social media creatives",
+        "Advertising creatives",
+        "Posters and banners",
+        "Brochures and catalogues",
+        "Menu design",
+        "Print advertisements",
+        "Outdoor advertising",
+        "Presentation design",
+        "Marketing collateral",
+        "Campaign design",
+        "Packaging graphics",
+        "Merchandise design"
+      ],
+      "relatedServiceIds": [
+        "branding-strategy",
+        "content-creation",
+        "website-development-ui-ux"
+      ],
+      "relatedIndustryIds": [
+        "cafes-coffee",
+        "restaurants-hospitality",
+        "lifestyle-fashion",
+        "startups-small-businesses",
+        "fmcg-d2c",
+        "retail-local-businesses"
+      ],
+      "seo": {
+        "title": "Graphic Design",
+        "description": "We develop distinctive visual communication that helps businesses stand out while maintaining consistency across every touchpoint."
+      },
+      "displayOrder": 3,
+      "publicationStatus": "published",
+      "visual": "graphic",
+      "theme": "burgundy",
+      "position": {
+        "x": 0.14,
+        "y": 0.76
+      },
+      "mobilePosition": {
+        "x": 0.25,
+        "y": 0.6
+      }
+    },
+    {
+      "serviceId": "website-development-ui-ux",
+      "slug": "website-development-ui-ux",
+      "title": "Website Development & UI/UX",
+      "heading": "Digital experiences with personality.",
+      "description": "We design intuitive, visually engaging and business-focused digital experiences.",
+      "fullDescription": "We design intuitive, visually engaging and business-focused digital experiences — from UX research and wireframing through responsive development and ongoing care.",
+      "businessNeed": "A useful, responsive digital home that expresses the brand across screen sizes.",
+      "deliverables": [
+        "Website strategy",
+        "Website design",
+        "Website development",
+        "Landing page design",
+        "E-commerce websites",
+        "Mobile application UI design",
+        "UX research",
+        "Wireframing",
+        "Interactive prototyping",
+        "Responsive design",
+        "Website redesign",
+        "Website maintenance"
+      ],
+      "relatedServiceIds": [
+        "branding-strategy",
+        "graphic-design",
+        "performance-marketing"
+      ],
+      "relatedIndustryIds": [
+        "cafes-coffee",
+        "restaurants-hospitality",
+        "gyms-fitness",
+        "lifestyle-fashion",
+        "startups-small-businesses",
+        "retail-local-businesses"
+      ],
+      "seo": {
+        "title": "Website Development & UI/UX",
+        "description": "We design intuitive, visually engaging and business-focused digital experiences."
+      },
+      "displayOrder": 4,
+      "publicationStatus": "published",
+      "visual": "digital",
+      "theme": "pastel-blue",
+      "position": {
+        "x": 0.78,
+        "y": 0.82
+      },
+      "mobilePosition": {
+        "x": 0.75,
+        "y": 0.82
+      }
+    },
+    {
+      "serviceId": "performance-marketing",
+      "slug": "performance-marketing",
+      "title": "Performance Marketing",
+      "heading": "Creativity backed by numbers.",
+      "description": "We combine strategic communication, targeted advertising and data-driven decision-making to help businesses reach the right audience.",
+      "fullDescription": "We combine strategic communication, targeted advertising and data-driven decision-making to help businesses reach the right audience and continuously refine performance.",
+      "businessNeed": "Deliberate audience and media planning supported by creative testing and campaign optimisation.",
+      "deliverables": [
+        "Meta Ads",
+        "Google Ads",
+        "Lead generation",
+        "Audience research",
+        "Advertising strategy",
+        "Ad creative development",
+        "Retargeting campaigns",
+        "Campaign optimisation",
+        "Search engine optimisation",
+        "Local SEO",
+        "Google Business Profile optimisation",
+        "Analytics and reporting"
+      ],
+      "relatedServiceIds": [
+        "branding-strategy",
+        "social-media-marketing",
+        "website-development-ui-ux"
+      ],
+      "relatedIndustryIds": [
+        "gyms-fitness",
+        "startups-small-businesses",
+        "fmcg-d2c"
+      ],
+      "seo": {
+        "title": "Performance Marketing",
+        "description": "We combine strategic communication, targeted advertising and data-driven decision-making to help businesses reach the right audience."
+      },
+      "displayOrder": 5,
+      "publicationStatus": "published",
+      "visual": "performance",
+      "theme": "burgundy",
+      "position": {
+        "x": 0.48,
+        "y": 0.89
+      },
+      "mobilePosition": {
+        "x": 0.25,
+        "y": 0.82
+      }
+    }
+  ],
+  "projects": [
+    {
+      "projectId": "a-softer-kind-of-structure",
+      "slug": "a-softer-kind-of-structure",
+      "number": "01",
+      "title": "A softer kind of structure",
+      "shortDescription": "Visual identity and packaging exploration built around calm rhythm, tactile lines and restrained warmth.",
+      "fullOverview": "A self-initiated visual identity study exploring how an independent coffee house or craft roaster can balance warmth with unmistakable architectural discipline. Rather than leaning on rustic tropes, the system pairs sweeping curved ribbons with disciplined typographic pacing.",
+      "projectType": "concept",
+      "typeLabel": "Concept exercise",
+      "industryId": "cafes-coffee",
+      "categories": [
+        "Branding",
+        "Graphic Design",
+        "Packaging"
+      ],
+      "relatedServiceIds": [
+        "branding-strategy",
+        "graphic-design",
+        "content-creation"
+      ],
+      "challenge": "Many neighbourhood café identities either blend into generic minimalism or crowd every surface with decorative clutter. This study asks how a single graphic motif can carry personality across packaging, menus and signage without overwhelming the product.",
+      "strategy": "Build the entire identity around one elastic visual thread that expands and tightens depending on the touchpoint — calm and spacious on retail bags, condensed and expressive on takeaway sleeves and window lettering.",
+      "designDirection": "Pastel blue surfaces anchor the cool counterpoint to deep burgundy ribbons and buttermilk paper highlights. Serif display headlines carry the story while small-caps utility labels handle product origin, roast notes and practical information.",
+      "deliverables": [
+        "Identity direction study",
+        "Ribbon motif system",
+        "Packaging wrap concept",
+        "Colour and typography pairing",
+        "Retail touchpoint composition"
+      ],
+      "coverArtwork": {
+        "variant": "weave",
+        "tone": "blue",
+        "size": "wide",
+        "alt": "Conceptual layered ribbon weave composition in deep burgundy and buttermilk over pastel blue",
+        "caption": "Primary woven ribbon study exploring movement and spatial balance.",
+        "label": "WEAVE STUDY / 01"
+      },
+      "gallery": [
+        {
+          "id": "weave-primary",
+          "kind": "artwork",
+          "aspect": "wide",
+          "tone": "blue",
+          "artworkVariant": "weave",
+          "artworkLabel": "IDENTITY MOTIF / 01",
+          "alt": "Full-width conceptual ribbon identity composition in pastel blue and burgundy",
+          "caption": "Conceptual study — core identity pattern scaling across wide retail surfaces."
+        },
+        {
+          "id": "weave-packaging",
+          "kind": "artwork",
+          "aspect": "portrait",
+          "tone": "buttermilk",
+          "artworkVariant": "packaging",
+          "artworkLabel": "PACKAGING STUDY / 02",
+          "alt": "Conceptual packaging dieline and typographic label layout in buttermilk and burgundy",
+          "caption": "Conceptual study — translating the curved rhythm into folded packaging wraps and labels."
+        },
+        {
+          "id": "weave-frame",
+          "kind": "artwork",
+          "aspect": "square",
+          "tone": "burgundy",
+          "artworkVariant": "frame",
+          "artworkLabel": "MOOD FRAMING / 03",
+          "alt": "Abstract editorial viewfinder composition on a deep burgundy ground",
+          "caption": "Conceptual study — photographic framing rules for future approved product imagery."
+        }
+      ],
+      "featured": true,
+      "publicationStatus": "published",
+      "displayOrder": 0,
+      "seo": {
+        "title": "A softer kind of structure — Concept Study",
+        "description": "Conceptual visual identity and packaging study exploring calm structure, woven linework and restrained colour."
+      }
+    },
+    {
+      "projectId": "words-with-a-point-of-view",
+      "slug": "words-with-a-point-of-view",
+      "number": "02",
+      "title": "Words with a point of view",
+      "shortDescription": "Editorial direction and typographic campaign study demonstrating how restraint gives brand messaging more weight.",
+      "fullOverview": "A conceptual editorial communication exercise exploring typography as the primary visual voice. Designed for lifestyle and fashion environments where every word has to hold attention without relying on noisy overlays or trend-chasing templates.",
+      "projectType": "concept",
+      "typeLabel": "Concept exercise",
+      "industryId": "lifestyle-fashion",
+      "categories": [
+        "Branding",
+        "Graphic Design",
+        "Social Media"
+      ],
+      "relatedServiceIds": [
+        "branding-strategy",
+        "social-media-marketing",
+        "content-creation"
+      ],
+      "challenge": "Social feeds and campaign lookbooks frequently bury clear ideas under competing graphics. This study tests how expressive serif scale, negative space and deliberate pacing can let three words carry an entire visual frame.",
+      "strategy": "Treat language as layout architecture. Alternate tight editorial statements with airy supporting frames so audiences instantly recognise the brand rhythm whether they encounter a print poster or a vertical social post.",
+      "designDirection": "Deep burgundy backdrops create dramatic contrast for tilted italic display typography accented with pastel blue and buttermilk highlights. Minimal numerical indexing gives each frame the collectable feel of an independent magazine issue.",
+      "deliverables": [
+        "Editorial voice direction",
+        "Typographic poster framework",
+        "Social campaign grid concept",
+        "Contrast and hierarchy guide",
+        "Print-to-screen pacing notes"
+      ],
+      "coverArtwork": {
+        "variant": "type",
+        "tone": "burgundy",
+        "size": "tall",
+        "alt": "Conceptual typographic poster reading say more less in buttermilk and pastel blue on burgundy",
+        "caption": "Typographic poster study testing scale, angle and colour emphasis.",
+        "label": "WORDS / 02"
+      },
+      "gallery": [
+        {
+          "id": "words-poster",
+          "kind": "artwork",
+          "aspect": "portrait",
+          "tone": "burgundy",
+          "artworkVariant": "type",
+          "artworkLabel": "POSTER DIRECTION / 01",
+          "alt": "Vertical editorial typography study on deep burgundy",
+          "caption": "Conceptual study — hero poster composition for print and vertical social formats."
+        },
+        {
+          "id": "words-social",
+          "kind": "artwork",
+          "aspect": "wide",
+          "tone": "blue",
+          "artworkVariant": "campaign",
+          "artworkLabel": "SOCIAL RHYTHM / 02",
+          "alt": "Conceptual layered campaign frames arranged across a pastel blue canvas",
+          "caption": "Conceptual study — repeating typographic cues across multi-slide social stories."
+        }
+      ],
+      "featured": true,
+      "publicationStatus": "published",
+      "displayOrder": 1,
+      "seo": {
+        "title": "Words with a point of view — Concept Study",
+        "description": "Conceptual editorial direction and social typography study built around clarity, contrast and voice."
+      }
+    },
+    {
+      "projectId": "a-language-of-movement",
+      "slug": "a-language-of-movement",
+      "number": "03",
+      "title": "A language of movement",
+      "shortDescription": "Digital experience and interface study exploring calm choreography, grid clarity and responsive motion.",
+      "fullOverview": "A development placeholder and interactive UI/UX study illustrating how motion, directional grids and clear typography can make digital journeys feel intuitive rather than theatrical. Prepared as an internal studio exploration for startup and digital-first brand environments.",
+      "projectType": "concept",
+      "typeLabel": "Development placeholder",
+      "industryId": "startups-small-businesses",
+      "categories": [
+        "UI/UX",
+        "Websites"
+      ],
+      "relatedServiceIds": [
+        "website-development-ui-ux",
+        "graphic-design"
+      ],
+      "challenge": "Many modern product websites either feel rigidly templated or overwhelm visitors with distracting scroll gimmicks. The aim was to map a motion language that guides attention while keeping reading, navigation and touch interaction effortless.",
+      "strategy": "Anchor every transition to a predictable crosshair grid and clear focal point. Motion reinforces hierarchy — revealing headlines, guiding focus across related sections and immediately honoring reduced-motion preferences.",
+      "designDirection": "Warm buttermilk canvases pair with hairline axis markers, bold pastel blue sweeping arcs and disciplined burgundy strokes. Interfaces prioritize generous negative space, legible scale across 360px–1920px viewports and clear keyboard focus states.",
+      "deliverables": [
+        "Interaction flow blueprint",
+        "Motion hierarchy concept",
+        "Responsive grid architecture",
+        "Accessible state patterns",
+        "Navigation prototype notes"
+      ],
+      "coverArtwork": {
+        "variant": "orbit",
+        "tone": "buttermilk",
+        "size": "standard",
+        "alt": "Conceptual orbital linework and crosshair axis diagram on buttermilk background",
+        "caption": "Directional motion and layout rhythm study for responsive digital experiences.",
+        "label": "MOTION / 03"
+      },
+      "gallery": [
+        {
+          "id": "orbit-primary",
+          "kind": "artwork",
+          "aspect": "wide",
+          "tone": "buttermilk",
+          "artworkVariant": "orbit",
+          "artworkLabel": "GRID & ORBIT / 01",
+          "alt": "Sweeping orbital curves intersecting a precise crosshair axis on buttermilk",
+          "caption": "Development placeholder — conceptual map of focal point transitions across screen sizes."
+        },
+        {
+          "id": "orbit-frame",
+          "kind": "artwork",
+          "aspect": "wide",
+          "tone": "blue",
+          "artworkVariant": "frame",
+          "artworkLabel": "VIEWPORT COMPOSITION / 02",
+          "alt": "Minimal viewport framing diagram on pastel blue",
+          "caption": "Development placeholder — responsive proportion study spanning mobile and desktop canvases."
+        }
+      ],
+      "featured": true,
+      "publicationStatus": "published",
+      "displayOrder": 2,
+      "seo": {
+        "title": "A language of movement — Digital Study",
+        "description": "Conceptual UI/UX and website motion study focused on clarity, rhythm and responsive craft."
+      }
+    },
+    {
+      "projectId": "rituals-in-the-feed",
+      "slug": "rituals-in-the-feed",
+      "number": "04",
+      "title": "Rituals in the feed",
+      "shortDescription": "Personal social media, photography direction and campaign pacing study shaped for hospitality storytelling.",
+      "fullOverview": "A personal creative study examining how restaurants and hospitality brands can build a consistent visual rhythm across social channels and paid campaigns without feeling repetitive. Built around recurring editorial beats instead of one-off promotional tiles.",
+      "projectType": "personal",
+      "typeLabel": "Personal study",
+      "industryId": "restaurants-hospitality",
+      "categories": [
+        "Social Media",
+        "Photography",
+        "Advertising Campaigns"
+      ],
+      "relatedServiceIds": [
+        "social-media-marketing",
+        "content-creation",
+        "performance-marketing"
+      ],
+      "challenge": "Hospitality accounts often swing between overly polished catalogue posts and hasty daily updates. This study proposes a modular visual grammar combining photography framing guidelines with clear campaign hooks.",
+      "strategy": "Structure each month around three repeatable layers: atmospheric storytelling frames, concise product moments and timely campaign announcements designed to adapt cleanly from organic carousels to targeted ads.",
+      "designDirection": "Layered rectangular frames evoke printed table cards, menu inserts and contact-sheet strips — pairing pastel blue breathing room with confident burgundy borders and buttermilk highlights.",
+      "deliverables": [
+        "Monthly content rhythm model",
+        "Carousel art-direction templates",
+        "Photography shot-list framework",
+        "Campaign adaptation grid"
+      ],
+      "coverArtwork": {
+        "variant": "campaign",
+        "tone": "blue",
+        "size": "tall",
+        "alt": "Conceptual stacked campaign cards and editorial grid composition on pastel blue",
+        "caption": "Modular campaign cadence study for social and paid storytelling.",
+        "label": "CAMPAIGN / 04"
+      },
+      "gallery": [
+        {
+          "id": "rituals-cards",
+          "kind": "artwork",
+          "aspect": "wide",
+          "tone": "blue",
+          "artworkVariant": "campaign",
+          "artworkLabel": "CAMPAIGN BEATS / 01",
+          "alt": "Stacked campaign storyboards arranged symmetrically across pastel blue",
+          "caption": "Personal study — balancing storytelling frames with direct campaign announcements."
+        },
+        {
+          "id": "rituals-frame",
+          "kind": "artwork",
+          "aspect": "portrait",
+          "tone": "burgundy",
+          "artworkVariant": "frame",
+          "artworkLabel": "SHOT DIRECTION / 02",
+          "alt": "Conceptual viewfinder and rule-of-thirds composition study on burgundy",
+          "caption": "Personal study — intended framing ratio guide for future approved hospitality photography."
+        }
+      ],
+      "featured": false,
+      "publicationStatus": "published",
+      "displayOrder": 3,
+      "seo": {
+        "title": "Rituals in the feed — Personal Study",
+        "description": "Personal social media, photography direction and campaign pacing study for hospitality brands."
+      }
+    },
+    {
+      "projectId": "objects-worth-keeping",
+      "slug": "objects-worth-keeping",
+      "number": "05",
+      "title": "Objects worth keeping",
+      "shortDescription": "Conceptual packaging graphics, brand architecture and product presentation study for D2C goods.",
+      "fullOverview": "A conceptual packaging and brand communication exercise focused on everyday FMCG and direct-to-consumer objects. The study investigates how disciplined hierarchy and generous unprinted surfaces can elevate shelf and unboxing moments alike.",
+      "projectType": "concept",
+      "typeLabel": "Concept exercise",
+      "industryId": "fmcg-d2c",
+      "categories": [
+        "Packaging",
+        "Photography",
+        "Branding",
+        "Graphic Design"
+      ],
+      "relatedServiceIds": [
+        "branding-strategy",
+        "graphic-design",
+        "content-creation"
+      ],
+      "challenge": "Crowded retail shelves and fast e-commerce thumbnails frequently push packaging toward visual noise. This exercise tests how clear typography, tactile geometry and calm colour blocking help a product earn attention quickly.",
+      "strategy": "Separate front-of-pack storytelling from detailed utility copy using crisp fold lines and front/side hierarchy. Pair primary colour coding with consistent label proportions so future SKU expansions stay effortless.",
+      "designDirection": "Inspired by apothecary labels and classic folded stationery: buttermilk planes contrast against rich burgundy spine bands, offset by pastel blue seal marks and spare numerical indexing.",
+      "deliverables": [
+        "Packaging hierarchy study",
+        "Label grid exploration",
+        "Product-line colour architecture",
+        "Still-life art direction notes"
+      ],
+      "coverArtwork": {
+        "variant": "packaging",
+        "tone": "burgundy",
+        "size": "wide",
+        "alt": "Conceptual folded packaging silhouette and apothecary label composition on burgundy",
+        "caption": "Packaging architecture study balancing shelf clarity and tactile restraint.",
+        "label": "PACKAGING / 05"
+      },
+      "gallery": [
+        {
+          "id": "objects-pack",
+          "kind": "artwork",
+          "aspect": "wide",
+          "tone": "burgundy",
+          "artworkVariant": "packaging",
+          "artworkLabel": "DIELINE STUDY / 01",
+          "alt": "Conceptual packaging dieline study in buttermilk and pastel blue on burgundy",
+          "caption": "Conceptual study — proportion and label hierarchy across box and pouch formats."
+        },
+        {
+          "id": "objects-weave",
+          "kind": "artwork",
+          "aspect": "wide",
+          "tone": "buttermilk",
+          "artworkVariant": "weave",
+          "artworkLabel": "PATTERN EXTENSION / 02",
+          "alt": "Secondary flowing linework motif on warm buttermilk",
+          "caption": "Conceptual study — inner tissue and unboxing ribbon pattern extension."
+        }
+      ],
+      "featured": false,
+      "publicationStatus": "published",
+      "displayOrder": 4,
+      "seo": {
+        "title": "Objects worth keeping — Concept Study",
+        "description": "Conceptual packaging graphics, brand architecture and product storytelling study for D2C goods."
+      }
+    },
+    {
+      "projectId": "quiet-signal-draft",
+      "slug": "quiet-signal-draft",
+      "number": "06",
+      "title": "Quiet signal (internal draft)",
+      "shortDescription": "Unpublished internal placeholder reserved to verify draft exclusion and future video case studies.",
+      "fullOverview": "Draft placeholder record intentionally kept unpublished until approved video production footage and commercial briefs are supplied.",
+      "projectType": "concept",
+      "typeLabel": "Internal draft",
+      "industryId": "retail-local-businesses",
+      "categories": [
+        "Videography",
+        "Advertising Campaigns"
+      ],
+      "relatedServiceIds": [
+        "content-creation",
+        "performance-marketing"
+      ],
+      "challenge": "Reserved for a future approved videography case study.",
+      "strategy": "Pending client brief and approved footage.",
+      "designDirection": "Pending approved production assets.",
+      "deliverables": [
+        "Draft placeholder"
+      ],
+      "coverArtwork": {
+        "variant": "frame",
+        "tone": "buttermilk",
+        "size": "standard",
+        "alt": "Unpublished placeholder frame",
+        "caption": "Internal draft — not published."
+      },
+      "gallery": [],
+      "featured": false,
+      "publicationStatus": "draft",
+      "displayOrder": 5,
+      "seo": {
+        "title": "Quiet signal (draft)",
+        "description": "Internal unpublished draft entry."
+      }
+    }
+  ],
+  "siteSettings": {
+    "key": "primary",
+    "name": "Salt Story Studio",
+    "tagline": "A little salt. A better story.",
+    "descriptor": "Adding flavour to brands.",
+    "location": "Bengaluru, India",
+    "navigation": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About Us",
+        "href": "/about"
+      },
+      {
+        "label": "Services",
+        "href": "/services"
+      },
+      {
+        "label": "Our Work",
+        "href": "/work"
+      },
+      {
+        "label": "Contact Us",
+        "href": "/contact"
+      }
+    ],
+    "footerNavigation": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About",
+        "href": "/about"
+      },
+      {
+        "label": "Services",
+        "href": "/services"
+      },
+      {
+        "label": "Our Work",
+        "href": "/work"
+      },
+      {
+        "label": "Our Process",
+        "href": "/process"
+      },
+      {
+        "label": "Industries",
+        "href": "/industries"
+      },
+      {
+        "label": "Journal",
+        "href": "/journal"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact"
+      },
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy-policy"
+      },
+      {
+        "label": "Terms & Conditions",
+        "href": "/terms-conditions"
+      }
+    ],
+    "socials": [
+      {
+        "label": "Instagram",
+        "href": null
+      },
+      {
+        "label": "LinkedIn",
+        "href": null
+      },
+      {
+        "label": "Behance",
+        "href": null
+      },
+      {
+        "label": "YouTube",
+        "href": null
+      },
+      {
+        "label": "WhatsApp",
+        "href": null
+      }
+    ],
+    "about": {
+      "hero": {
+        "title": "Every great story needs a little salt.",
+        "introduction": "Salt Story Studio is an independent creative and digital marketing studio based in Bengaluru, India."
+      },
+      "story": {
+        "thesis": "The world doesn't need more content. It needs better stories.",
+        "paragraphs": [
+          "At Salt Story Studio, we bring together creative thinking, strategic communication and digital expertise to help businesses discover their identity, communicate their value and build meaningful relationships with their audiences.",
+          "From building brands from scratch to helping established businesses find their next chapter, we bring the right ingredients together."
+        ]
+      },
+      "whySalt": {
+        "title": "A little can change the whole story.",
+        "body": "Salt is our metaphor for the thoughtful details that bring a brand into focus: a point of view, a useful idea, a clear voice and a feeling worth remembering. We bring those creative ingredients together with care and purpose."
+      },
+      "missionVision": {
+        "approvalStatus": "client-supplied",
+        "mission": "To help businesses discover their unique identity and communicate it through thoughtful strategy, meaningful storytelling and impactful creative experiences.",
+        "vision": "To become a trusted creative partner for ambitious businesses by building distinctive, culturally relevant and commercially meaningful brands."
+      },
+      "philosophy": {
+        "title": "Make it mean something.",
+        "body": "Good creative work starts with listening. Strategy gives it direction; original ideas give it distinction; thoughtful design and communication help it connect. We work with clients as collaborators, shaping the work around their business and audience."
+      },
+      "founder": {
+        "name": "Likhith P Arya",
+        "role": "Founder, Salt Story Studio",
+        "note": [
+          "I started Salt Story Studio with the belief that businesses deserve more than just good-looking content. They deserve an identity, a voice and a story that genuinely represents who they are.",
+          "Coming from a background in graphic and communication design, photography and visual storytelling, I've always been fascinated by how creativity can influence the way people perceive and connect with brands.",
+          "Salt Story Studio is an extension of that belief — a space where creativity, strategy and meaningful storytelling come together."
+        ],
+        "portraitStatus": "pending-approval"
+      }
+    },
+    "coreValues": [
+      {
+        "id": "creativity",
+        "name": "Creativity",
+        "note": "Make room for original thinking."
+      },
+      {
+        "id": "authenticity",
+        "name": "Authenticity",
+        "note": "Let the work sound and feel like you."
+      },
+      {
+        "id": "curiosity",
+        "name": "Curiosity",
+        "note": "Ask better questions before making."
+      },
+      {
+        "id": "collaboration",
+        "name": "Collaboration",
+        "note": "Build the work together."
+      },
+      {
+        "id": "integrity",
+        "name": "Integrity",
+        "note": "Be clear, considered and accountable."
+      },
+      {
+        "id": "impact",
+        "name": "Impact",
+        "note": "Give every idea a reason to be there."
+      }
+    ],
+    "teamDepartments": [
+      {
+        "id": "strategy-client-servicing",
+        "name": "Strategy & Client Servicing",
+        "index": "01"
+      },
+      {
+        "id": "branding-creative-design",
+        "name": "Branding & Creative Design",
+        "index": "02"
+      },
+      {
+        "id": "content-production",
+        "name": "Content & Production",
+        "index": "03"
+      },
+      {
+        "id": "social-digital-marketing",
+        "name": "Social Media & Digital Marketing",
+        "index": "04"
+      },
+      {
+        "id": "website-development-ui-ux",
+        "name": "Website Development & UI/UX",
+        "index": "05"
+      }
+    ],
+    "processStages": [
+      {
+        "id": "discover",
+        "number": "01",
+        "name": "Discover",
+        "description": "Understand the business, audience, objectives and challenges.",
+        "prompt": "Start by listening."
+      },
+      {
+        "id": "strategise",
+        "number": "02",
+        "name": "Strategise",
+        "description": "Define positioning, direction and the creative approach.",
+        "prompt": "Find the point of view."
+      },
+      {
+        "id": "create",
+        "number": "03",
+        "name": "Create",
+        "description": "Translate strategy into original creative work.",
+        "prompt": "Give the idea a form."
+      },
+      {
+        "id": "refine",
+        "number": "04",
+        "name": "Refine",
+        "description": "Collaborate, review and improve the work.",
+        "prompt": "Make the details matter."
+      },
+      {
+        "id": "launch",
+        "number": "05",
+        "name": "Launch",
+        "description": "Bring the approved work into the real world.",
+        "prompt": "Put the story in motion."
+      },
+      {
+        "id": "grow",
+        "number": "06",
+        "name": "Grow",
+        "description": "Evaluate, learn and continuously improve.",
+        "prompt": "Keep learning as you go."
+      }
+    ],
+    "seoDefaults": {
+      "title": "Salt Story Studio — A little salt. A better story.",
+      "description": "We blend strategy, creativity, design and storytelling to build brands worth remembering."
+    }
+  },
+  "media": [
+    {
+      "mediaId": "site-icon-svg",
+      "url": "/icon.svg",
+      "resourceType": "svg",
+      "format": "svg",
+      "alt": "Salt Story Studio icon mark",
+      "caption": "Local application favicon mark.",
+      "folder": "brand",
+      "tags": [
+        "brand",
+        "icon",
+        "local"
+      ],
+      "source": "local",
+      "publicationStatus": "published"
+    }
+  ]
+}

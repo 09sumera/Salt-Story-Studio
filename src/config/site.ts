@@ -1,0 +1,31 @@
+export const siteConfig = {
+  name: 'Salt Story Studio',
+  tagline: 'A little salt. A better story.',
+  descriptor: 'Adding flavour to brands.',
+  navigation: [
+    { label: 'Home', href: '/' },
+    { label: 'About Us', href: '/about' },
+    { label: 'Services', href: '/services' },
+    { label: 'Our Work', href: '/work' },
+    { label: 'Contact Us', href: '/contact' },
+  ],
+  footerNavigation: [
+    { label: 'Home', href: '/' },
+    { label: 'About', href: '/about' },
+    { label: 'Services', href: '/services' },
+    { label: 'Our Work', href: '/work' },
+    { label: 'Our Process', href: '/process' },
+    { label: 'Industries', href: '/industries' },
+    { label: 'Journal', href: '/journal' },
+    { label: 'Contact', href: '/contact' },
+    { label: 'Privacy Policy', href: '/privacy-policy' },
+    { label: 'Terms & Conditions', href: '/terms-conditions' },
+  ],
+  socials: [
+    { label: 'Instagram', href: null },
+    { label: 'LinkedIn', href: null },
+    { label: 'Behance', href: null },
+    { label: 'YouTube', href: null },
+    { label: 'WhatsApp', href: null },
+  ],
+} as const;
